@@ -1,6 +1,6 @@
 {
   "app": "Thai Stock & Crypto Scanner Pro",
-  "scanned_at": "2026-12-22T14:55:20.015482+00:00",
+  "scanned_at": "2026-12-22T20:46:05.906850+00:00",
   "mode": "signal-only",
   "results": [
     {
@@ -12,36 +12,36 @@
       "time": "2026-12-22T16:15:00+07:00",
       "price": 38.20000076,
       "rsi": 56.49,
-      "ema20": 38.12497474,
-      "ema50": 37.93928577,
-      "macd_hist": 0.01545479,
-      "atr": 0.15244282,
-      "stop_loss": 37.97133653,
-      "target1": 38.54299711,
-      "target2": 38.77166135,
+      "ema20": 38.1249756,
+      "ema50": 37.93938076,
+      "macd_hist": 0.0154575,
+      "atr": 0.15255542,
+      "stop_loss": 37.97116764,
+      "target1": 38.54325045,
+      "target2": 38.77208358,
       "risk_reward_t1": 1.5,
       "volume_confirmed": true,
       "breakout": false,
       "timeframes": {
         "daily": {
-          "trend": "NEUTRAL",
-          "close": 38.20000076,
-          "ema20": 37.99941823,
-          "ema50": 38.73775,
-          "candles": 1210
+          "trend": "BEARISH",
+          "close": 37.90000153,
+          "ema20": 37.97830428,
+          "ema50": 38.75969895,
+          "candles": 1209
         },
         "weekly": {
           "trend": "NEUTRAL",
-          "close": 38.20000076,
-          "ema20": 38.81753763,
-          "ema50": 37.4839906,
+          "close": 37.90000153,
+          "ema20": 38.78896628,
+          "ema50": 37.47222592,
           "candles": 262
         },
         "monthly": {
           "trend": "BULLISH",
-          "close": 38.20000076,
-          "ema20": 36.31658649,
-          "ema50": 35.13415751,
+          "close": 37.90000153,
+          "ema20": 36.28801513,
+          "ema50": 35.12239283,
           "candles": 61
         }
       }
@@ -56,7 +56,7 @@
       "price": 53.75,
       "rsi": 61.16,
       "ema20": 53.53584352,
-      "ema50": 53.44508227,
+      "ema50": 53.44508592,
       "macd_hist": 0.03373367,
       "atr": 0.28216925,
       "stop_loss": 53.32674612,
@@ -68,23 +68,23 @@
       "timeframes": {
         "daily": {
           "trend": "BEARISH",
-          "close": 53.5,
-          "ema20": 55.26429288,
-          "ema50": 57.55402536,
-          "candles": 1210
+          "close": 53.0,
+          "ema20": 55.45000792,
+          "ema50": 57.71949578,
+          "candles": 1209
         },
         "weekly": {
           "trend": "NEUTRAL",
-          "close": 53.5,
-          "ema20": 57.82000402,
-          "ema50": 56.44603742,
+          "close": 53.0,
+          "ema20": 57.77238498,
+          "ema50": 56.42642957,
           "candles": 262
         },
         "monthly": {
           "trend": "BEARISH",
-          "close": 53.5,
-          "ema20": 54.73956092,
-          "ema50": 56.21762245,
+          "close": 53.0,
+          "ema20": 54.69194188,
+          "ema50": 56.19801461,
           "candles": 61
         }
       }
@@ -97,10 +97,10 @@
       "reason": "Entry/exit conditions not fully met",
       "time": "2026-12-22T16:15:00+07:00",
       "price": 338.0,
-      "rsi": 63.59,
-      "ema20": 336.0928038,
-      "ema50": 334.77401849,
-      "macd_hist": 0.0298812,
+      "rsi": 62.63,
+      "ema20": 336.11017757,
+      "ema50": 334.79389319,
+      "macd_hist": 0.02522117,
       "atr": 1.22856103,
       "stop_loss": 336.15715845,
       "target1": 340.76426232,
@@ -111,23 +111,23 @@
       "timeframes": {
         "daily": {
           "trend": "NEUTRAL",
-          "close": 338.0,
-          "ema20": 333.94653258,
-          "ema50": 337.46579488,
-          "candles": 1210
+          "close": 336.0,
+          "ema20": 333.5198518,
+          "ema50": 337.44399059,
+          "candles": 1209
         },
         "weekly": {
           "trend": "BEARISH",
-          "close": 338.0,
-          "ema20": 340.79554762,
-          "ema50": 341.11596541,
+          "close": 336.0,
+          "ema20": 340.60507143,
+          "ema50": 341.03753404,
           "candles": 262
         },
         "monthly": {
           "trend": "BULLISH",
-          "close": 338.0,
-          "ema20": 328.74123072,
-          "ema50": 290.2052165,
+          "close": 336.0,
+          "ema20": 328.55075453,
+          "ema50": 290.12678513,
           "candles": 61
         }
       }
@@ -153,24 +153,24 @@
       "breakout": true,
       "timeframes": {
         "daily": {
-          "trend": "BULLISH",
-          "close": 248.0,
-          "ema20": 247.56814008,
-          "ema50": 246.31947871,
-          "candles": 1210
+          "trend": "NEUTRAL",
+          "close": 245.0,
+          "ema20": 247.52268114,
+          "ema50": 246.250886,
+          "candles": 1209
         },
         "weekly": {
           "trend": "BULLISH",
-          "close": 248.0,
-          "ema20": 242.02130743,
-          "ema50": 224.18726185,
+          "close": 245.0,
+          "ema20": 241.73559314,
+          "ema50": 224.0696148,
           "candles": 262
         },
         "monthly": {
           "trend": "BULLISH",
-          "close": 248.0,
-          "ema20": 209.26360586,
-          "ema50": 178.90174209,
+          "close": 245.0,
+          "ema20": 208.97789158,
+          "ema50": 178.78409503,
           "candles": 61
         }
       }
@@ -185,7 +185,7 @@
       "price": 50.75,
       "rsi": 52.41,
       "ema20": 50.63140993,
-      "ema50": 50.66671484,
+      "ema50": 50.66671082,
       "macd_hist": 0.03362783,
       "atr": 0.31209649,
       "stop_loss": 50.28185526,
@@ -197,23 +197,23 @@
       "timeframes": {
         "daily": {
           "trend": "BULLISH",
-          "close": 51.0,
-          "ema20": 50.2539824,
-          "ema50": 48.51946131,
-          "candles": 1210
+          "close": 50.5,
+          "ema20": 50.17545423,
+          "ema50": 48.41821483,
+          "candles": 1209
         },
         "weekly": {
           "trend": "BULLISH",
-          "close": 51.0,
-          "ema20": 47.84118794,
-          "ema50": 47.14176739,
+          "close": 50.5,
+          "ema20": 47.7935689,
+          "ema50": 47.12215955,
           "candles": 262
         },
         "monthly": {
           "trend": "NEUTRAL",
-          "close": 51.0,
-          "ema20": 48.02205756,
-          "ema50": 51.84519746,
+          "close": 50.5,
+          "ema20": 47.97443851,
+          "ema50": 51.82558962,
           "candles": 61
         }
       }
@@ -239,24 +239,24 @@
       "breakout": false,
       "timeframes": {
         "daily": {
-          "trend": "NEUTRAL",
-          "close": 59.75,
-          "ema20": 59.67302484,
-          "ema50": 60.39774369,
-          "candles": 412
+          "trend": "BEARISH",
+          "close": 59.5,
+          "ema20": 59.6649222,
+          "ema50": 60.42418221,
+          "candles": 411
         },
         "weekly": {
           "trend": "NEUTRAL",
-          "close": 59.75,
-          "ema20": 60.71860773,
-          "ema50": 58.60282425,
+          "close": 59.5,
+          "ema20": 60.69479821,
+          "ema50": 58.59302033,
           "candles": 91
         },
         "monthly": {
           "trend": "BULLISH",
-          "close": 59.75,
-          "ema20": 56.02163346,
-          "ema50": 52.30442847,
+          "close": 59.5,
+          "ema20": 55.99782394,
+          "ema50": 52.29462455,
           "candles": 21
         }
       }
@@ -271,8 +271,8 @@
       "price": 177.5,
       "rsi": 41.76,
       "ema20": 178.17794253,
-      "ema50": 177.69300717,
-      "macd_hist": -0.14528087,
+      "ema50": 177.6929995,
+      "macd_hist": -0.14528089,
       "atr": 0.90165926,
       "stop_loss": 176.14751111,
       "target1": 179.52873333,
@@ -282,24 +282,24 @@
       "breakout": false,
       "timeframes": {
         "daily": {
-          "trend": "BEARISH",
-          "close": 177.0,
-          "ema20": 179.46414657,
-          "ema50": 198.64227537,
-          "candles": 1210
+          "trend": "NEUTRAL",
+          "close": 180.5,
+          "ema20": 179.72353041,
+          "ema50": 199.52563355,
+          "candles": 1209
         },
         "weekly": {
           "trend": "BEARISH",
-          "close": 177.0,
-          "ema20": 215.08842111,
-          "ema50": 230.25360306,
+          "close": 180.5,
+          "ema20": 215.42175445,
+          "ema50": 230.39085797,
           "candles": 262
         },
         "monthly": {
           "trend": "NEUTRAL",
-          "close": 177.0,
-          "ema20": 212.25062193,
-          "ema50": 159.58916881,
+          "close": 180.5,
+          "ema20": 212.58395526,
+          "ema50": 159.72642371,
           "candles": 61
         }
       }
@@ -310,16 +310,16 @@
       "market": "crypto",
       "signal": "WAIT",
       "reason": "Entry/exit conditions not fully met",
-      "time": "2026-12-22T14:45:00+00:00",
-      "price": 45372.2,
-      "rsi": 52.18,
-      "ema20": 45326.31148939,
-      "ema50": 45292.26761716,
-      "macd_hist": -6.63410546,
-      "atr": 190.36844303,
-      "stop_loss": 45086.64733545,
-      "target1": 45800.52899682,
-      "target2": 46086.08166137,
+      "time": "2026-12-22T20:45:00+00:00",
+      "price": 46682.28,
+      "rsi": 77.74,
+      "ema20": 45656.574752,
+      "ema50": 45451.58025027,
+      "macd_hist": 176.04813639,
+      "atr": 264.06040763,
+      "stop_loss": 46286.18938856,
+      "target1": 47276.41591716,
+      "target2": 47672.5065286,
       "risk_reward_t1": 1.5,
       "volume_confirmed": false,
       "breakout": false,
@@ -353,16 +353,16 @@
       "market": "crypto",
       "signal": "WAIT",
       "reason": "Entry/exit conditions not fully met",
-      "time": "2026-12-22T14:45:00+00:00",
-      "price": 1472.24,
-      "rsi": 51.46,
-      "ema20": 1470.62911002,
-      "ema50": 1473.31813287,
-      "macd_hist": 0.65580168,
-      "atr": 7.32903402,
-      "stop_loss": 1461.24644898,
-      "target1": 1488.73032653,
-      "target2": 1499.72387756,
+      "time": "2026-12-22T20:45:00+00:00",
+      "price": 1515.76,
+      "rsi": 74.86,
+      "ema20": 1483.31670177,
+      "ema50": 1477.0671118,
+      "macd_hist": 5.40917545,
+      "atr": 9.54662679,
+      "stop_loss": 1501.44005982,
+      "target1": 1537.23991027,
+      "target2": 1551.55985045,
       "risk_reward_t1": 1.5,
       "volume_confirmed": false,
       "breakout": false,
@@ -396,16 +396,16 @@
       "market": "crypto",
       "signal": "WAIT",
       "reason": "Entry/exit conditions not fully met",
-      "time": "2026-12-22T14:45:00+00:00",
-      "price": 443.1,
-      "rsi": 51.38,
-      "ema20": 442.94036439,
-      "ema50": 442.50751859,
-      "macd_hist": -0.07175457,
-      "atr": 1.51014358,
-      "stop_loss": 440.83478463,
-      "target1": 446.49782306,
-      "target2": 448.76303843,
+      "time": "2026-12-22T20:45:00+00:00",
+      "price": 453.7,
+      "rsi": 78.63,
+      "ema20": 445.63167764,
+      "ema50": 443.82411575,
+      "macd_hist": 1.38215113,
+      "atr": 2.18369863,
+      "stop_loss": 450.42445206,
+      "target1": 458.61332191,
+      "target2": 461.88886986,
       "risk_reward_t1": 1.5,
       "volume_confirmed": false,
       "breakout": false,
@@ -439,16 +439,16 @@
       "market": "crypto",
       "signal": "WAIT",
       "reason": "Entry/exit conditions not fully met",
-      "time": "2026-12-22T14:45:00+00:00",
-      "price": 57.46,
-      "rsi": 51.88,
-      "ema20": 57.38965656,
-      "ema50": 57.44446725,
-      "macd_hist": 0.00780643,
-      "atr": 0.27650047,
-      "stop_loss": 57.0452493,
-      "target1": 58.08212605,
-      "target2": 58.49687676,
+      "time": "2026-12-22T20:45:00+00:00",
+      "price": 59.44,
+      "rsi": 77.92,
+      "ema20": 57.98020627,
+      "ema50": 57.6691538,
+      "macd_hist": 0.24865516,
+      "atr": 0.40638097,
+      "stop_loss": 58.83042854,
+      "target1": 60.35435718,
+      "target2": 60.96392864,
       "risk_reward_t1": 1.5,
       "volume_confirmed": false,
       "breakout": false,
@@ -480,18 +480,18 @@
       "symbol": "XRP/USDT",
       "name": "XRP",
       "market": "crypto",
-      "signal": "SELL / EXIT WATCH",
-      "reason": "EMA20<EMA50, RSI<45 and MACD negative",
-      "time": "2026-12-22T14:45:00+00:00",
-      "price": 0.7418,
-      "rsi": 44.29,
-      "ema20": 0.74336721,
-      "ema50": 0.7460718,
-      "macd_hist": -9.918e-05,
-      "atr": 0.0028124,
-      "stop_loss": 0.73758141,
-      "target1": 0.74812789,
-      "target2": 0.75234648,
+      "signal": "WAIT",
+      "reason": "Entry/exit conditions not fully met",
+      "time": "2026-12-22T20:45:00+00:00",
+      "price": 0.7644,
+      "rsi": 78.86,
+      "ema20": 0.74780783,
+      "ema50": 0.74578351,
+      "macd_hist": 0.00305358,
+      "atr": 0.00428393,
+      "stop_loss": 0.75797411,
+      "target1": 0.77403884,
+      "target2": 0.78046473,
       "risk_reward_t1": 1.5,
       "volume_confirmed": false,
       "breakout": false,
@@ -524,8 +524,8 @@
   "summary": {
     "total": 12,
     "buy_watch": 1,
-    "sell_watch": 1,
-    "wait": 10,
+    "sell_watch": 0,
+    "wait": 11,
     "errors": 0
   },
   "disclaimer": "Signals are informational, may be delayed or wrong, and do not guarantee profit."
